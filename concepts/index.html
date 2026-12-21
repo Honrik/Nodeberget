@@ -1,0 +1,10 @@
+﻿<!doctype html>
+<html lang="nb">
+<meta charset="utf-8">
+<title>Nodeberget</title>
+<script>
+const page = new URLSearchParams(location.search).get("page") === "info" ? "info-hytte" : "index";
+location.replace("../html/norwegian/" + page + "-no.html" + location.hash);
+</script>
+<a href="../html/norwegian/index-no.html">Nodeberget</a>
+</html>
