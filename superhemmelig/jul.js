@@ -1,4 +1,4 @@
-const parcel = "u6BN+h+LIYYi3GoVLXlGFoNM1h9OkMPJxwXi1ltWGrz3k8sSwfOA4UhzIVg76d8xFoNYcj1Yu+zmL5oFzTxcGZ5nyE3sVnCM3lDRc5xH/LkVfXQII8llMgYE3BAaEJFNgv97Zvt+KqAVgLsyWBTFDILxLthS5IdzHe9b8Nlw9MImQ82yMAYydBCYzPVY7qvZXblTyf+tb4P6drUrX87FypLjQvwBiQhdHwPD1EDoelBVjzWQucntbmUlb+YS8K9UV9BGFIDqTkSV7H7H0gTDT+hQ2BuTR4jCci7qfU9wI7yZzOVjDuUvOnTMl4fgaxJANUwD5F6v/jpJJJn7w1J+6W0oVUKKsUsuY5WJSJjRqTRb+xslH4t9erM6WR6XvJx3hXRFjjY7DYVfpI96lLMm+9m9ahjr/dK/5yWQK5GhT2SG7zAl3kFZZ8L3XcVUsNBvmYag0g+DWMJNZ6NwdhvMDTLo6+/QGLef1EN7qvJL7ZkaIXw96M3BO/cn2x1O+syuun5F+MhXQEyNNrVc6NySEFSqI37vxSVU/vI+hEWqplm9cEjrejrHVF7uFhkWcgRRFO5BWhV1SsBwBI4uUXLUVwejTu+4sdwsweG6K5UTNHc5g6DagaGF7z7kc7niCf983efWW2rZGRLjy0ku1iAkgvTba+WC9pHoIzPtKo49ZZqnnZcyx7ks99uzn8X45n4wNm4myoKc+0y0RorOlcH8nZo42iQGOewhayIXbLXAD98vKkaRVqyT5+SdjIoPCy+bu5X4ioxwRnX4xbM0pRFUKwKPLCaVAJSaQ39IwUO4SOtklQzAIpS9yndSbo2XxfIzQB2ozOi31MRh8vxBOYdVKXtfPqAUlICv6fMtBzifaPXI9/tkkVWf/E//BOmcOSJh4ZH/8EjolHJ+rpV4T4GlCJ/FwMqYe34RTpi+8eGVn6kTRoCpIMryZChiV4PglnGGj57HX9MrXR1miPe61+9/B7Q6QJbdwJfcqAuq9XtwKkFSv8fuRsXto1mJf8tjtvrT0TJCtvFZ82APMwI0gyTbjA==";
+const parcel = "61wJURwXalF4HZsrumeFNWWCeEceUG7vb3wQqA0syQD+aEMs6Yr3H2R6zG6TqzQSfwpOm/JPOUP+kzuF7mdehjP2TUqKRqceD/r1Gf+thPqc1ISQvJLt7lejDpO2wcDH6nxqQcFu1oF1Fb8tx295oPd3+RSPEUAxB9dO+qIbfTbZ6akiuyxsAk+rnAfuErYm4DS8w5BuQWoXhtwzKPKnm97tJXHYg+/V4j1GDSfeTTy+2+WpwCCJ6zlBKRvjJgD02Sh/VEgiXd3UjzCljEXp1ZECtnI3QHlUV9y8Epkp1eCwfKpFLb6MJVIxcmMGNmo3POMtdHLxp7+4jS8sDlQ6JqSOds7pwhhHhzpGibritUa1daILXeHXjSiCjafVYPxPhyrJ4dUvAY+Hrx6l4xEXYnqcW0Q50CSFwPFthqwofqdluMaAVHV3jO2e9Hl59cne13lvIoVEuDt0FCwmr21IqbXHwrPfyooifuRJlK7a5rfvQYIwrfUiR8W8af/X2L1a0SxmZXLyNJ6gP+fmT3ROs5mlsnfXlfZFGCExtc+EYYe/3sCtQe1TXpVIMSqKgHvWeJcxiv454qYxI3rV+XyWUfnSnZHlZMTR47mcwgSWl8i3fIsnzeTfNCbjSVkthOCY+6vIUlfVyfY9rcZM9K9Pff8dYsdmFSnTr2459Hbp7EP0ioSa5M/hcVErPM25jY8rS3rW/3BHkkcEfr/FenyfSZ3evrxJYMaGFSGqYpJjpfLA/jdW7oegE1WmHfH+7FntrNaJk1B1VZ3qxxbJWBqN7bpJ5G/0T0Na9wEt4aqbjeqlu/NNE3anukvp0WPlI2SxEJvtfkdEmBK2oriadkJEpV1pUEGn1vJaCU8Hcek64Anojn8xPnMCrtLzq2oOlwJt7kbIgR39wjBhoi+K+Uk1xE/loziTu6aBTKYRVzyJHSrKdDeDldA4m3n00sET493DcgBWsshbPCxRSyWkk+G8jASWuJUHtkTSUBO2KtH1qpbarHp4fGHokYs1P7Ru1q2BsJDyLb90HqebR1e064CuVC/wJLRccrwqG5ScoCidvCwB69P8UUN3jcMJDzfZsEGx57XSpLv42GVQ0tQ=";
 const stage = document.querySelector("#stage");
 const meter = document.querySelector("#meter");
 const message = document.querySelector("#message");
@@ -27,7 +27,7 @@ document.querySelector("form").onsubmit = async event => {
   const submit = event.currentTarget.querySelector("button");
   submit.disabled = true;
   try {
-    gift = await unpack(input.value);
+    gift = await unpack(input.value.toLowerCase());
   } catch {
     message.textContent = "Det var ikke riktig passord. Prøv igjen!";
     submit.disabled = false;
@@ -231,7 +231,7 @@ function reveal(){
   <path fill="#ffda84" d="m60 0 5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1Z"/>
   <path fill="none" stroke="#ffe2aa" stroke-width="3" d="M36 49q19 15 48 0M25 81q28 16 69-4M16 108q40 11 86-4"/>
   <g fill="#bd3536"><circle cx="53" cy="56" r="5"/><circle cx="76" cy="83" r="5"/><circle cx="40" cy="110" r="5"/></g></svg>
-  <h2>${gift.heading}</h2><p><strong>${gift.gift}</strong></p><p>${gift.note}</p><p>${gift.sign}</p>`;
+  <h2>${gift.heading}</h2><p><strong>${gift.gift}</strong></p><p>${gift.note}</p><p>${gift.extraNote}</p><p>${gift.sign}</p>`;
   for(let i=0;i<40;i++){
     const flake=document.createElement("span");
     flake.className="snow";
